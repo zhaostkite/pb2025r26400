@@ -91,6 +91,8 @@ else
 	messagebox('Information','Connect database fail: '+ sqlca.sqlerrtext)
 end if
 
+
+//setlanguage
 end event
 
 event systemerror;Choose Case error.Number
